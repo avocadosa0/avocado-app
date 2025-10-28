@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "130605285459",
+    "project_id": "avocado-a25df",
+    "storage_bucket": "avocado-a25df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130605285459:android:f6ef978e87bbd52a1506a6",
+        "android_client_info": {
+          "package_name": "com.avocado"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfmxvJCWVAjvQjsxq55i3477ZPUY6L-zI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

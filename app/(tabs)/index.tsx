@@ -1,5 +1,5 @@
 import { Image } from 'expo-image';
-import { StyleSheet } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 
 import { HelloWave } from '@/components/HelloWave';
 import ParallaxScrollView from '@/components/ParallaxScrollView';
@@ -11,10 +11,13 @@ export default function HomeScreen() {
     <ParallaxScrollView
       headerBackgroundColor={{ light: '#4CAF50', dark: '#2E7D32' }}
       headerImage={
-        <Image
-          source={require('@/assets/images/avocadoicon.jpeg')}
-          style={styles.avocadoLogo}
-        />
+        <View style={styles.logoContainer}>
+          <Image
+            source={require('@/assets/images/avocadoicon.jpeg')}
+            style={styles.avocadoLogo}
+            contentFit="contain"
+          />
+        </View>
       }>
       <ThemedView style={styles.titleContainer}>
         <ThemedText type="title">¡Bienvenido a Avocado!</ThemedText>
@@ -57,11 +60,15 @@ const styles = StyleSheet.create({
     gap: 8,
     marginBottom: 16,
   },
+  logoContainer: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    width: '100%',
+    height: '100%',
+  },
   avocadoLogo: {
-    height: 120,
-    width: 120,
-    bottom: 0,
-    left: 0,
-    position: 'absolute',
+    height: 100,
+    width: 100,
   },
 });

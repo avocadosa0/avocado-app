@@ -11,12 +11,14 @@ export const APP_CONFIG = {
 // URLs de la API (cuando esté lista)
 export const API_CONFIG = {
   baseUrl: 'https://api.avocado-bacalar.com', // URL de ejemplo
+  paymentsBaseUrl: 'http://localhost:3000', // Backend de pagos local
   endpoints: {
     restaurants: '/restaurants',
     menu: '/menu',
     orders: '/orders',
     users: '/users',
     auth: '/auth',
+    payments: '/api/payments',
   },
 };
 
@@ -32,4 +34,5 @@ export const DELIVERY_CONFIG = {
 export const PAYMENT_CONFIG = {
   supportedMethods: ['card', 'cash', 'digital'],
   currency: 'MXN',
+  stripePublishableKey: process.env.EXPO_PUBLIC_STRIPE_PUBLISHABLE_KEY || '',
 };
